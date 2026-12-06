@@ -1,0 +1,6 @@
+{
+  "name": "C172S Interactive Aircraft Laboratory",
+  "description": "Browser-based 3D Cessna 172S Skyhawk SP (G1000 NAV III) interactive aircraft systems, mechanical animation, weight & balance, and aerodynamics visualization laboratory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
